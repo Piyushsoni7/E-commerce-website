@@ -3,7 +3,7 @@ import Home from './Pages/Home/Home'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Nav from './Component/Nav/Nav'
 import Shop from './Pages/shop/shop'
-import Cart from './Pages/cart/cart'
+import Cart from './Pages/Cart/Cart.jsx'
 import Footer from './Component/footer/footer'
 import Contact from './Pages/Contact/Contact.jsx'
 function App() {
