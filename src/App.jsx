@@ -5,8 +5,7 @@ import Nav from './Component/Nav/Nav'
 import Shop from './Pages/shop/shop'
 import Cart from './Pages/cart/cart'
 import Footer from './Component/footer/footer'
-import Contact from './Pages/contact/contact'
-
+import Contact from './Pages/Contact/Contact.jsx'
 function App() {
   return (
     <>
